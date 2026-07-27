@@ -1,36 +1,160 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# JP Service Center
 
-## Getting Started
+A modern, responsive service website for **JP Service Center**, providing washing machine repair, AC service, installation, spare part replacement, and related home appliance services across Gummidipoondi and nearby areas.
 
-First, run the development server:
+## 🌐 Live Website
+
+https://www.jpservice.in/
+
+## 📍 Business Location
+
+JP Service and Sales
+NH 716A, Bandikavanoor, Tamil Nadu 600067
+
+### Service Areas
+
+* Gummidipoondi
+* Periyapalayam
+* Uthukottai
+* Redhills
+* Ponneri
+* Thiruvallur
+
+## 🛠️ Services
+
+* Washing Machine Repair
+* Front Load Washing Machine Service
+* Top Load Washing Machine Service
+* Washing Machine Spare Part Replacement
+* Washing Machine Spare Part Sales
+* AC Service
+* AC Installation
+* LG Washing Machine Service
+* Samsung Washing Machine Service
+* IFB Washing Machine Service
+* Multi-brand Washing Machine Service
+
+## ✨ Features
+
+* Fully responsive design
+* Mobile-first user experience
+* Call and WhatsApp contact actions
+* Service area information
+* Service showcase
+* Customer-focused landing page
+* SEO-optimized metadata
+* Semantic HTML structure
+* Fast and modern UI
+* Responsive navigation
+* Smooth animations and interactions
+
+## 🧰 Tech Stack
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+* Vercel
+
+## 📁 Project Structure
+
+```text
+src/
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── sitemap.ts
+│   └── robots.ts
+│
+├── components/
+│   ├── Navbar
+│   ├── Hero
+│   ├── Services
+│   ├── About
+│   ├── Service Areas
+│   ├── Contact
+│   └── Footer
+│
+└── public/
+    ├── images/
+    └── assets/
+```
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone <your-repository-url>
+```
+
+### 2. Navigate to the project
+
+```bash
+cd <project-folder>
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser to view the website.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📦 Build for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+To start the production server:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔍 SEO
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The website includes SEO foundations such as:
 
-## Deploy on Vercel
+* Page title optimization
+* Meta description
+* Relevant local search keywords
+* Robots configuration
+* XML sitemap
+* Canonical URL
+* Open Graph metadata
+* Local business structured data
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The website is optimized for local service searches related to washing machine repair and AC services in the surrounding service areas.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📱 Contact
+
+### Phone
+
++91 95852 89293
+
+### WhatsApp
+
++91 95852 89293
+
+## 🚀 Deployment
+
+The website is deployed using Vercel and connected to the custom domain:
+
+**https://www.jpservice.in/**
+
+## 📄 License
+
+This project was developed for JP Service Center.
+
+All website content, branding, design assets, images, and source code are protected and may not be copied, redistributed, or reused without permission from the project owner.
+
+© 2026 JP Service Center. All rights reserved.
