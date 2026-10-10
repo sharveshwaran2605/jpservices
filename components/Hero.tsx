@@ -1,3 +1,4 @@
+
 "use client";
 
 import React from "react";
@@ -18,7 +19,7 @@ export default function Hero({ onBookClick }: HeroProps) {
           alt=""
           fill
           priority
-          sizes="(max-width: 768px) 100vw, 100vw"
+          sizes="100vw"
           className="object-cover opacity-35"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0b1c30] via-transparent to-transparent opacity-80" />
@@ -42,7 +43,10 @@ export default function Hero({ onBookClick }: HeroProps) {
 
           {/* Description */}
           <p className="text-base md:text-lg text-white/80 leading-relaxed max-w-2xl">
-            Fast, affordable washing machine repair in Gummidipoondi, Periyapalayam, Uthukottai, Thiruvallur and Redhills. Expert technicians for LG, Samsung, IFB, Whirlpool, Bosch, Haier, front load, top load and semi automatic models.
+            Fast, affordable washing machine repair in Gummidipoondi,
+            Periyapalayam, Uthukottai, Thiruvallur and Redhills. Expert
+            technicians for LG, Samsung, IFB, Whirlpool, Bosch, Haier, front
+            load, top load and semi automatic models.
           </p>
 
           {/* CTAs */}
@@ -53,6 +57,7 @@ export default function Hero({ onBookClick }: HeroProps) {
             >
               Book Washing Machine Repair
             </button>
+
             <a
               href="https://wa.me/919585289293"
               target="_blank"
@@ -65,28 +70,29 @@ export default function Hero({ onBookClick }: HeroProps) {
         </div>
       </div>
 
-      {/* Trust Ribbon / Service Ribbon */}
+      {/* Trust Ribbon */}
       <div className="relative z-10 w-full bg-surface-container-low/95 backdrop-blur-sm border-t border-outline-variant py-4 px-margin-mobile md:px-margin-desktop">
         <ul className="max-w-container-max mx-auto flex flex-wrap justify-between items-center gap-4 text-xs md:text-sm font-semibold text-on-surface list-none p-0 m-0">
           <li className="flex items-center gap-2">
-            <CheckCircle className="h-4.5 w-4.5 text-success-custom fill-success-custom/10" />
+            <CheckCircle className="h-4 w-4 text-success-custom fill-success-custom/10" />
             <span>Licensed &amp; Insured</span>
           </li>
+
           <li className="h-4 w-px bg-outline-variant hidden md:block" aria-hidden="true" />
+
           <li className="flex items-center gap-2">
-            <CheckCircle className="h-4.5 w-4.5 text-success-custom fill-success-custom/10" />
+            <CheckCircle className="h-4 w-4 text-success-custom fill-success-custom/10" />
             <span>Same Day Service</span>
           </li>
+
           <li className="h-4 w-px bg-outline-variant hidden md:block" aria-hidden="true" />
+
           <li className="flex items-center gap-2">
-            <CheckCircle className="h-4.5 w-4.5 text-success-custom fill-success-custom/10" />
+            <CheckCircle className="h-4 w-4 text-success-custom fill-success-custom/10" />
             <span>5-Star Rated Service</span>
           </li>
         </ul>
       </div>
     </section>
-    
   );
 }
-
-
